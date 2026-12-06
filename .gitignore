@@ -24,6 +24,10 @@ __pycache__/
 venv/
 .pytest_cache/
 
+# JavaScript / packaging
+node_modules/
+dist/
+
 # Coverage and test output
 .coverage
 coverage.xml
